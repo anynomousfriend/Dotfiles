@@ -1,0 +1,181 @@
+/* SwayNotificationCenter - Black & White Theme with Sharp Corners */
+
+* {
+    all: unset;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+}
+
+/* Control Center */
+.control-center {
+    background: #000000;
+    border: 2px solid #ffffff;
+    border-radius: 0px;
+    color: #ffffff;
+}
+
+.control-center .notification-row {
+    background: #000000;
+    border: 1px solid #333333;
+    border-radius: 0px;
+    margin: 5px;
+    padding: 5px;
+}
+
+.control-center .notification-row:hover {
+    background: #1a1a1a;
+    border: 1px solid #ffffff;
+}
+
+.control-center .notification {
+    background: transparent;
+    border-radius: 0px;
+    padding: 5px;
+}
+
+/* Notification Window */
+.notification {
+    background: #000000;
+    border: 2px solid #ffffff;
+    border-radius: 0px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.notification.critical {
+    border: 2px solid #ff0000;
+    background: #1a0000;
+}
+
+.notification.low {
+    border: 1px solid #666666;
+}
+
+/* Notification content */
+.notification-content {
+    background: transparent;
+    padding: 5px;
+    color: #ffffff;
+}
+
+.summary {
+    font-weight: bold;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.body {
+    color: #cccccc;
+    margin-top: 5px;
+}
+
+.time {
+    color: #999999;
+    font-size: 11px;
+}
+
+/* Close button */
+.close-button {
+    background: #000000;
+    border: 1px solid #ffffff;
+    border-radius: 0px;
+    color: #ffffff;
+    padding: 2px 8px;
+    margin: 5px;
+}
+
+.close-button:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+/* Control center header */
+.widget-title {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px;
+    background: #000000;
+    border-bottom: 2px solid #ffffff;
+}
+
+.widget-title button {
+    background: #000000;
+    border: 1px solid #ffffff;
+    border-radius: 0px;
+    color: #ffffff;
+    padding: 5px 10px;
+    margin-left: 10px;
+}
+
+.widget-title button:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+/* DND toggle */
+.widget-dnd {
+    background: #000000;
+    border: 1px solid #ffffff;
+    border-radius: 0px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.widget-dnd > switch {
+    background: #333333;
+    border: 1px solid #ffffff;
+    border-radius: 0px;
+}
+
+.widget-dnd > switch:checked {
+    background: #ffffff;
+}
+
+.widget-dnd > switch slider {
+    background: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 0px;
+}
+
+/* Buttons */
+button {
+    background: #000000;
+    border: 1px solid #ffffff;
+    border-radius: 0px;
+    color: #ffffff;
+    padding: 5px 15px;
+}
+
+button:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+/* Scrollbar */
+scrollbar {
+    background: #000000;
+    border-left: 1px solid #ffffff;
+}
+
+scrollbar slider {
+    background: #333333;
+    border: 1px solid #ffffff;
+    border-radius: 0px;
+}
+
+scrollbar slider:hover {
+    background: #666666;
+}
+
+/* Clear all button */
+.widget-title button.clear-all {
+    background: #000000;
+    border: 1px solid #ff0000;
+    color: #ff0000;
+}
+
+.widget-title button.clear-all:hover {
+    background: #ff0000;
+    color: #ffffff;
+}
