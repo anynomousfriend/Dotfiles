@@ -1,0 +1,172 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 24,
+    "spacing": 4,
+    "modules-left": [
+        "hyprland/workspaces"
+    ],
+    "modules-center": [
+        "clock",
+        "custom/notification"
+    ],
+    "modules-right": [
+        "group/collapsible",
+        "custom/network",
+        "custom/volume",
+        "battery"
+    ],
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "on-click": "activate",
+        "sort-by-number": true,
+        "active-only": false,
+        "all-outputs": false
+    },
+    "custom/notification": {
+        "exec": "swaync-client -swb",
+        "return-type": "json",
+        "format": "{icon}",
+        "format-icons": {
+            "notification": "󰂚",
+            "none": "󰂚",
+            "dnd-notification": "󰂛",
+            "dnd-none": "󰂛"
+        },
+        "tooltip": true,
+        "on-click": "swaync-client -t -sw",
+        "escape": true
+    },
+    "clock": {
+        "format": "{:%B %d  %I:%M %p}",
+        "tooltip-format": "<tt><small>{calendar}</small></tt>",
+        "calendar": {
+            "mode": "month",
+            "format": {
+                "months": "<span color='#ffffff'><b>{}</b></span>",
+                "days": "<span color='#cccccc'><b>{}</b></span>",
+                "weekdays": "<span color='#999999'><b>{}</b></span>",
+                "today": "<span color='#000000' background='#ffffff'><b>{}</b></span>"
+            }
+        }
+    },
+    "group/collapsible": {
+        "orientation": "horizontal",
+        "drawer": {
+            "transition-duration": 300,
+            "transition-left-to-right": true
+        },
+        "modules": [
+            "custom/chevron",
+            "memory",
+            "custom/dnd",
+            "custom/wallpaper",
+            "custom/tlp",
+            "custom/hyprsunset",
+            "custom/caffeine",
+            "bluetooth"
+        ]
+    },
+    "custom/chevron": {
+        "format": ">",
+        "tooltip": false
+    },
+    "memory": {
+        "interval": 5,
+        "format": " {used:0.1f}G/{total:0.1f}G",
+        "tooltip-format": "RAM: {used:0.2f}GiB / {total:0.2f}GiB ({percentage}%)\nSwap: {swapUsed:0.2f}GiB / {swapTotal:0.2f}GiB ({swapPercentage}%)\nAvailable: {avail:0.2f}GiB",
+        "states": {
+            "warning": 70,
+            "critical": 90
+        }
+    },
+    "custom/dnd": {
+        "exec": "~/.config/waybar/scripts/dnd-status.sh",
+        "interval": 1,
+        "return-type": "json",
+        "format": "{text}",
+        "on-click": "swaync-client -d -sw"
+    },
+    "custom/wallpaper": {
+        "exec": "~/.config/hypr/scripts/wallpaper-random.sh get",
+        "interval": 5,
+        "return-type": "json",
+        "format": "{text}",
+        "on-click": "~/.config/hypr/scripts/wallpaper-random.sh random"
+    },
+    "custom/tlp": {
+        "exec": "~/.config/waybar/scripts/tlp-mode.sh get",
+        "interval": 10,
+        "return-type": "json",
+        "format": "{text}",
+        "on-click": "~/.config/waybar/scripts/tlp-mode.sh menu"
+    },
+    "custom/hyprsunset": {
+        "exec": "~/.config/waybar/scripts/hyprsunset-toggle.sh get",
+        "interval": 5,
+        "return-type": "json",
+        "format": "{text}",
+        "on-click": "~/.config/waybar/scripts/hyprsunset-toggle.sh toggle",
+        "on-click-right": "~/.config/waybar/scripts/hyprsunset-toggle.sh menu"
+    },
+    "custom/caffeine": {
+        "exec": "~/.config/waybar/scripts/caffeine.sh get",
+        "interval": 5,
+        "return-type": "json",
+        "format": "{text}",
+        "on-click": "~/.config/waybar/scripts/caffeine.sh menu"
+    },
+    "custom/network": {
+        "exec": "~/.config/waybar/scripts/network.sh",
+        "interval": 5,
+        "return-type": "json",
+        "format": "{text}"
+    },
+    "custom/volume": {
+        "exec": "~/.config/waybar/scripts/volume.sh",
+        "interval": 1,
+        "return-type": "json",
+        "format": "{}",
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-scroll-up": "wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+",
+        "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"
+    },
+    "bluetooth": {
+        "format": "󰂯",
+        "format-connected": "󰂱",
+        "format-connected-battery": "󰂱",
+        "format-disabled": "󰂲",
+        "format-off": "󰂲",
+        "tooltip-format": "Bluetooth: {status}",
+        "tooltip-format-connected": "{device_alias}\n{num_connections} connected\n\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "tooltip-format-enumerate-connected-battery": "{device_alias}\t{device_battery_percentage}%",
+        "on-click": "~/.config/waybar/scripts/bluetooth-tui.sh menu"
+    },
+    "battery": {
+        "interval": 10,
+        "states": {
+            "full": 95,
+            "good": 80,
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon} {capacity}%",
+        "format-charging": "󰂄 {capacity}%",
+        "format-plugged": "󰂄 {capacity}%",
+        "format-full": "󰁹 {capacity}%",
+        "format-icons": [
+            "󰁺",
+            "󰁻",
+            "󰁼",
+            "󰁽",
+            "󰁾",
+            "󰁿",
+            "󰂀",
+            "󰂁",
+            "󰂂",
+            "󰁹"
+        ],
+        "tooltip-format": "{timeTo}\nPower: {power}W"
+    }
+}
