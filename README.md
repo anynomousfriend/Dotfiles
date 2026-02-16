@@ -97,13 +97,75 @@ chmod +x install.sh
 ```
 
 This will install:
-- Hyprland and related tools (hyprlock, hypridle, etc.)
-- Wayland utilities (waybar, wofi, swaync, swww, etc.)
-- Terminal emulators and shells (kitty, zellij, zsh)
-- Audio stack (PipeWire, playerctl)
-- Power management (TLP, brightnessctl)
-- Network tools (NetworkManager, Bluez)
-- And much more!
+
+### Hyprland Ecosystem
+- **hyprland** - Wayland compositor
+- **hyprlock** - Screen locker
+- **hypridle** - Idle daemon
+- **hyprpaper** - Wallpaper utility
+- **hyprpicker** - Color picker
+- **xdg-desktop-portal-hyprland** - Desktop portal for screen sharing
+
+### Wayland Tools
+- **waybar** - Status bar
+- **wofi** - Application launcher
+- **SwayNotificationCenter** - Notification daemon
+- **swayosd** - On-screen display (volume/brightness)
+- **swww** - Wallpaper daemon (built from source)
+- **grim** - Screenshot utility
+- **slurp** - Region selector for screenshots
+- **satty** - Screenshot annotation tool
+- **wl-clipboard** - Clipboard utilities
+- **cliphist** - Clipboard manager
+- **wlsunset** - Blue light filter
+
+### Terminal Tools
+- **kitty** - Terminal emulator
+- **zellij** - Terminal multiplexer
+- **neovim** - Text editor
+- **fzf** - Fuzzy finder
+
+### Audio
+- **pipewire** - Audio server
+- **pipewire-pulseaudio** - PulseAudio compatibility
+- **wireplumber** - Session manager
+- **pavucontrol** - Volume control GUI
+- **playerctl** - Media player controller
+
+### Power Management
+- **brightnessctl** - Brightness control
+- **tlp** - Power management
+- **tlp-rdw** - TLP Radio Device Wizard
+
+### Network & Bluetooth
+- **NetworkManager** - Network manager
+- **network-manager-applet** - NM applet
+- **bluez** - Bluetooth support
+- **bluez-tools** - Bluetooth tools
+- **blueman** - Bluetooth manager GUI
+
+### Desktop Applications
+- **nautilus** - File manager
+- **polkit-gnome** / **mate-polkit** - Authentication agent
+- **qt5-qtwayland** - Qt5 Wayland support
+- **qt6-qtwayland** - Qt6 Wayland support
+- **wlogout** - Logout manager
+
+### Fonts
+- **google-noto-fonts** - Noto fonts
+- **google-noto-emoji-fonts** - Emoji support
+- **fontawesome-fonts** - Font Awesome icons
+- **JetBrainsMono Nerd Font** - Included in repository
+
+### Utilities
+- **jq** - JSON processor
+- **inotify-tools** - File watching
+- **xdg-utils** - XDG utilities
+- **xdg-user-dirs** - User directories
+- **polkit** - Authorization framework
+- **libnotify** - Notification library
+- **ImageMagick** - Image manipulation
+- **curl** / **git** - Networking & version control
 
 ### Step 3: Install GNU Stow
 
