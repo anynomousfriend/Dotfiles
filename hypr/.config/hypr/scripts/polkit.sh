@@ -7,6 +7,8 @@
 AGENTS=(
     "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
     "/usr/libexec/polkit-gnome-authentication-agent-1"
+    "/usr/libexec/mate-polkit"
+    "/usr/bin/mate-polkit"
     "/usr/libexec/polkit-mate-authentication-agent-1"
     "/usr/libexec/lxqt-policykit-agent"
     "/usr/lib/x86_64-linux-gnu/libexec/polkit-kde-authentication-agent-1"
