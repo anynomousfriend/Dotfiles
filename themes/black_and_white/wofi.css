@@ -1,0 +1,7 @@
+/* Black & White Theme */
+@define-color background #000000;
+@define-color border #ffffff;
+@define-color text #ffffff;
+@define-color selected-bg #ffffff;
+@define-color selected-text #000000;
+@define-color hover-bg #333333;

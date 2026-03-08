@@ -1,0 +1,12 @@
+/* Catppuccin Mocha Theme */
+@define-color background #1e1e2e;
+@define-color background-alt #181825;
+@define-color border #cba6f7;
+@define-color text #cdd6f4;
+@define-color text-muted #bac2de;
+@define-color text-time #a6adc8;
+@define-color hover #313244;
+@define-color border-muted #45475a;
+@define-color border-low #585b70;
+@define-color critical #f38ba8;
+@define-color critical-bg #11111b;

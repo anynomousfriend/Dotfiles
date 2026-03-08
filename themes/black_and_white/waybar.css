@@ -1,0 +1,12 @@
+/* Black & White Theme */
+@define-color background #000000;
+@define-color foreground #ffffff;
+@define-color border #ffffff;
+
+@define-color hover #333333;
+@define-color muted #666666;
+
+@define-color critical #ff0000;
+@define-color warning #ffaa00;
+@define-color good #00ff00;
+@define-color info #00aaff;

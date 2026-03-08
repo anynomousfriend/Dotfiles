@@ -1,4 +1,5 @@
-/* SwayNotificationCenter - Black & White Theme with Sharp Corners */
+/* SwayNotificationCenter - Modular Theme */
+@import url("../../themes/active/swaync.css");
 
 * {
     all: unset;
@@ -8,23 +9,23 @@
 
 /* Control Center */
 .control-center {
-    background: #000000;
-    border: 2px solid #ffffff;
+    background: @background;
+    border: 2px solid @border;
     border-radius: 0px;
-    color: #ffffff;
+    color: @text;
 }
 
 .control-center .notification-row {
-    background: #000000;
-    border: 1px solid #333333;
+    background: @background;
+    border: 1px solid @border-muted;
     border-radius: 0px;
     margin: 5px;
     padding: 5px;
 }
 
 .control-center .notification-row:hover {
-    background: #1a1a1a;
-    border: 1px solid #ffffff;
+    background: @background-alt;
+    border: 1px solid @border;
 }
 
 .control-center .notification {
@@ -35,147 +36,147 @@
 
 /* Notification Window */
 .notification {
-    background: #000000;
-    border: 2px solid #ffffff;
+    background: @background;
+    border: 2px solid @border;
     border-radius: 0px;
     padding: 10px;
     margin: 5px;
 }
 
 .notification.critical {
-    border: 2px solid #ff0000;
-    background: #1a0000;
+    border: 2px solid @critical;
+    background: @critical-bg;
 }
 
 .notification.low {
-    border: 1px solid #666666;
+    border: 1px solid @border-low;
 }
 
 /* Notification content */
 .notification-content {
     background: transparent;
     padding: 5px;
-    color: #ffffff;
+    color: @text;
 }
 
 .summary {
     font-weight: bold;
-    color: #ffffff;
+    color: @text;
     font-size: 14px;
 }
 
 .body {
-    color: #cccccc;
+    color: @text-muted;
     margin-top: 5px;
 }
 
 .time {
-    color: #999999;
+    color: @text-time;
     font-size: 11px;
 }
 
 /* Close button */
 .close-button {
-    background: #000000;
-    border: 1px solid #ffffff;
+    background: @background;
+    border: 1px solid @border;
     border-radius: 0px;
-    color: #ffffff;
+    color: @text;
     padding: 2px 8px;
     margin: 5px;
 }
 
 .close-button:hover {
-    background: #ffffff;
-    color: #000000;
+    background: @text;
+    color: @background;
 }
 
 /* Control center header */
 .widget-title {
-    color: #ffffff;
+    color: @text;
     font-size: 16px;
     font-weight: bold;
     padding: 10px;
-    background: #000000;
-    border-bottom: 2px solid #ffffff;
+    background: @background;
+    border-bottom: 2px solid @border;
 }
 
 .widget-title button {
-    background: #000000;
-    border: 1px solid #ffffff;
+    background: @background;
+    border: 1px solid @border;
     border-radius: 0px;
-    color: #ffffff;
+    color: @text;
     padding: 5px 10px;
     margin-left: 10px;
 }
 
 .widget-title button:hover {
-    background: #ffffff;
-    color: #000000;
+    background: @text;
+    color: @background;
 }
 
 /* DND toggle */
 .widget-dnd {
-    background: #000000;
-    border: 1px solid #ffffff;
+    background: @background;
+    border: 1px solid @border;
     border-radius: 0px;
     padding: 10px;
     margin: 5px;
 }
 
 .widget-dnd > switch {
-    background: #333333;
-    border: 1px solid #ffffff;
+    background: @border-muted;
+    border: 1px solid @border;
     border-radius: 0px;
 }
 
 .widget-dnd > switch:checked {
-    background: #ffffff;
+    background: @border;
 }
 
 .widget-dnd > switch slider {
-    background: #ffffff;
-    border: 1px solid #000000;
+    background: @border;
+    border: 1px solid @background;
     border-radius: 0px;
 }
 
 /* Buttons */
 button {
-    background: #000000;
-    border: 1px solid #ffffff;
+    background: @background;
+    border: 1px solid @border;
     border-radius: 0px;
-    color: #ffffff;
+    color: @text;
     padding: 5px 15px;
 }
 
 button:hover {
-    background: #ffffff;
-    color: #000000;
+    background: @text;
+    color: @background;
 }
 
 /* Scrollbar */
 scrollbar {
-    background: #000000;
-    border-left: 1px solid #ffffff;
+    background: @background;
+    border-left: 1px solid @border;
 }
 
 scrollbar slider {
-    background: #333333;
-    border: 1px solid #ffffff;
+    background: @border-muted;
+    border: 1px solid @border;
     border-radius: 0px;
 }
 
 scrollbar slider:hover {
-    background: #666666;
+    background: @border-low;
 }
 
 /* Clear all button */
 .widget-title button.clear-all {
-    background: #000000;
-    border: 1px solid #ff0000;
-    color: #ff0000;
+    background: @background;
+    border: 1px solid @critical;
+    color: @critical;
 }
 
 .widget-title button.clear-all:hover {
-    background: #ff0000;
-    color: #ffffff;
+    background: @critical;
+    color: @text;
 }

@@ -1,3 +1,5 @@
+@import url("../../themes/active/waybar.css");
+
 * {
     border: none;
     border-radius: 0;
@@ -7,36 +9,36 @@
 }
 
 window#waybar {
-    background: #000000;
-    color: #ffffff;
+    background: @background;
+    color: @foreground;
 }
 
 #workspaces {
-    background: #000000;
+    background: @background;
 }
 
 #workspaces button {
     padding: 0 8px;
-    background: #000000;
-    color: #ffffff;
+    background: @background;
+    color: @foreground;
     border-bottom: 2px solid transparent;
 }
 
 #workspaces button.active {
-    background: #ffffff;
-    color: #000000;
-    border-bottom: 2px solid #ffffff;
+    background: @foreground;
+    color: @background;
+    border-bottom: 2px solid @border;
 }
 
 #workspaces button:hover {
-    background: #333333;
-    color: #ffffff;
+    background: @hover;
+    color: @foreground;
 }
 
 #clock {
     padding: 0 15px;
-    background: #000000;
-    color: #ffffff;
+    background: @background;
+    color: @foreground;
     font-weight: bold;
 }
 
@@ -53,16 +55,16 @@ window#waybar {
 #battery,
 #memory {
     padding: 0 10px;
-    background: #000000;
-    color: #ffffff;
+    background: @background;
+    color: @foreground;
 }
 
 #custom-tlp.performance {
-    color: #00ff00;  /* Green for performance mode */
+    color: @good;  /* Performance mode */
 }
 
 #custom-tlp.battery {
-    color: #ffaa00;  /* Orange for battery saver mode */
+    color: @warning;  /* Battery saver mode */
 }
 
 #custom-notification {
@@ -84,40 +86,40 @@ window#waybar {
 
 /* Collapsible group styling */
 #group-collapsible {
-    background: #000000;
+    background: @background;
 }
 
 #custom-hyprsunset.active {
-    color: #ff9500;  /* Orange when night light is active */
+    color: @warning;  /* Warning color when night light is active */
 }
 
 #custom-hyprsunset.inactive {
-    color: #ffffff;  /* White when off */
+    color: @foreground;  /* Default color when off */
 }
 
 #custom-volume.bluetooth {
-    color: #00aaff;  /* Blue when connected to bluetooth */
+    color: @info;  /* Info color when connected to bluetooth */
 }
 
 #custom-volume.muted {
-    color: #ff0000;  /* Red when muted */
+    color: @critical;  /* Critical color when muted */
 }
 
 #custom-caffeine.never {
-    color: #ffff00;  /* Yellow - Never sleep (infinity) */
+    color: @warning;  /* Warning color - Never sleep (infinity) */
     font-weight: bold;
 }
 
 #custom-caffeine.min10 {
-    color: #00ff00;  /* Green - 10 minutes */
+    color: @good;  /* Good color - 10 minutes */
 }
 
 #custom-caffeine.min20 {
-    color: #ff8800;  /* Orange - 20 minutes */
+    color: @warning;  /* Warning color - 20 minutes */
 }
 
 #custom-caffeine.min30 {
-    color: #ff0000;  /* Red - 30 minutes */
+    color: @critical;  /* Critical color - 30 minutes */
 }
 
 #custom-chevron {
@@ -144,11 +146,11 @@ window#waybar {
 }
 
 #memory.warning {
-    color: #ffaa00;  /* Orange when memory usage is high */
+    color: @warning;  /* Warning color when memory usage is high */
 }
 
 #memory.critical {
-    color: #ff0000;  /* Red when memory usage is critical */
+    color: @critical;  /* Critical color when memory usage is critical */
     font-weight: bold;
 }
 
@@ -170,32 +172,32 @@ window#waybar {
 
 #battery.charging,
 #battery.plugged {
-    color: #00ff00;  /* Green when charging */
+    color: @good;  /* Good color when charging */
 }
 
 #battery.full {
-    color: #00ff00;  /* Green when fully charged */
+    color: @good;  /* Good color when fully charged */
 }
 
 #battery.good {
-    color: #ffffff;  /* White when battery is good */
+    color: @foreground;  /* Default color when battery is good */
 }
 
 #battery.warning {
-    color: #ffaa00;  /* Orange when battery is low */
+    color: @warning;  /* Warning color when battery is low */
 }
 
 #battery.critical {
-    color: #ff0000;  /* Red when battery is critical */
+    color: @critical;  /* Critical color when battery is critical */
     font-weight: bold;
 }
 
 tooltip {
-    background: #000000;
-    border: 1px solid #ffffff;
+    background: @background;
+    border: 1px solid @foreground;
     border-radius: 0;
 }
 
 tooltip label {
-    color: #ffffff;
+    color: @foreground;
 }
