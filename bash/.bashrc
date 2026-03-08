@@ -26,6 +26,9 @@ unset rc
 
 eval "$(mise activate bash)"
 
-#aliases
+# Prompt
+eval "$(starship init bash)"
 
+#aliases
 alias ls='eza -alG --color=always --icons --group-directories-first'
+
